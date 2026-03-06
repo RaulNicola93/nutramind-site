@@ -1,28 +1,279 @@
 <!DOCTYPE html>
-<html>
-<head>
-  <title>NutraMind Privacy Policy</title>
-</head>
-<body>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NutraMind Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f6f2ea;
+        --panel: #fffdf9;
+        --text: #1f2933;
+        --muted: #52606d;
+        --border: #d9cbb8;
+        --accent: #8d5a2b;
+        --accent-soft: #f3e4d1;
+      }
 
-<h1>NutraMind Privacy Policy</h1>
+      * {
+        box-sizing: border-box;
+      }
 
-<p>Last updated: March 2026</p>
+      body {
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        background:
+          radial-gradient(circle at top, #fff8ef 0%, var(--bg) 45%, #efe4d4 100%);
+        color: var(--text);
+        line-height: 1.65;
+      }
 
-<p>NutraMind is a nutrition tracking and AI-powered dietary assistant developed by Raul Nicola.</p>
+      main {
+        width: min(860px, calc(100% - 32px));
+        margin: 32px auto;
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 32px 24px 48px;
+        box-shadow: 0 18px 40px rgba(84, 62, 38, 0.08);
+      }
 
-<h2>Information We Collect</h2>
-<p>The app may collect information you provide such as food logs, nutrition data, and dietary preferences. 
-Limited technical information such as device type and usage statistics may also be collected to improve the app.</p>
+      h1,
+      h2,
+      h3 {
+        line-height: 1.2;
+        color: #2f2418;
+      }
 
-<h2>How Information Is Used</h2>
-<p>The information is used to provide nutrition insights, generate recommendations, and improve the app.</p>
+      h1 {
+        margin: 0 0 8px;
+        font-size: clamp(2rem, 4vw, 2.8rem);
+      }
 
-<h2>Data Sharing</h2>
-<p>NutraMind does not sell personal data. Some technical data may be processed by service providers that help operate the app.</p>
+      h2 {
+        margin-top: 32px;
+        font-size: 1.35rem;
+        padding-top: 10px;
+        border-top: 1px solid var(--border);
+      }
 
-<h2>Contact</h2>
-<p>Email: your-email@example.com</p>
+      p,
+      li {
+        font-size: 1rem;
+      }
 
-</body>
+      .meta {
+        margin: 0 0 20px;
+        color: var(--muted);
+      }
+
+      .notice {
+        padding: 14px 16px;
+        background: var(--accent-soft);
+        border: 1px solid #e5caa8;
+        border-radius: 12px;
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      ul {
+        padding-left: 22px;
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.95em;
+      }
+
+      @media (max-width: 640px) {
+        main {
+          width: calc(100% - 20px);
+          margin: 10px auto;
+          padding: 24px 16px 36px;
+          border-radius: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Privacy Policy for NutraMind</h1>
+      <p class="meta">Last updated: March 6, 2026</p>
+
+      <p class="notice">
+        NutraMind is provided by Raul Nicola. This Privacy Policy explains what information we collect,
+        how we use it, when we share it, how long we keep it, and what choices you may have.
+      </p>
+
+      <p>
+        This Privacy Policy applies to the NutraMind mobile application and related services.
+      </p>
+
+      <h2>1. Information We Collect</h2>
+      <p>Depending on how you use NutraMind, we may collect the following categories of information:</p>
+      <ul>
+        <li>
+          <strong>Account and sign-in information.</strong> If you sign in with Google, we may receive
+          your Google account identifier, email address, and basic profile information such as your name.
+        </li>
+        <li>
+          <strong>Profile and nutrition information.</strong> This can include age, sex, height, weight,
+          activity level, goals, goal preferences, nutrition targets, favorite foods, foods to avoid,
+          custom foods, recipes, repeat items, meal logs, and related nutrition calculations.
+        </li>
+        <li>
+          <strong>Measurements and progress information.</strong> This can include body measurements,
+          notes, timestamps, and progress photos you choose to upload.
+        </li>
+        <li>
+          <strong>Chat and app content.</strong> If you use chat or text-based food logging features, we
+          may store the messages and related structured results needed to provide the service.
+        </li>
+        <li>
+          <strong>Photos you upload.</strong> If you upload food photos or label photos, we process those
+          images to support app features such as chat photo input or nutrition label parsing.
+        </li>
+        <li>
+          <strong>Voice input.</strong> If you use voice input, your audio is transmitted for
+          transcription so the app can convert speech to text.
+        </li>
+        <li>
+          <strong>Technical and operational information.</strong> We may collect basic technical data
+          needed to operate and secure the app, such as request metadata, timestamps, and error logs.
+        </li>
+      </ul>
+
+      <h2>2. How We Use Information</h2>
+      <p>We use information we collect to:</p>
+      <ul>
+        <li>create and maintain your account and session;</li>
+        <li>log meals, calculate nutrition data, and show your nutrition history and targets;</li>
+        <li>support chat, photo, and voice features that you choose to use;</li>
+        <li>store your preferences, custom foods, recipes, repeat items, measurements, and progress photos;</li>
+        <li>export your data when requested;</li>
+        <li>monitor, secure, troubleshoot, and improve the app; and</li>
+        <li>comply with legal obligations and enforce our terms.</li>
+      </ul>
+
+      <h2>3. How Information Is Shared</h2>
+      <p>We do not sell your personal information. We may share information in the following situations:</p>
+      <ul>
+        <li>
+          <strong>Service providers.</strong> We may use third-party providers that help us operate the
+          app, such as hosting, database, authentication, and AI/transcription providers.
+        </li>
+        <li>
+          <strong>Google Sign-In.</strong> If you choose Google Sign-In, Google provides identity
+          information needed to authenticate you.
+        </li>
+        <li>
+          <strong>AI and transcription processing.</strong> Text, images, and audio that you submit for AI
+          features may be processed by OpenAI through our backend in order to parse food entries, read
+          labels, or transcribe voice input.
+        </li>
+        <li>
+          <strong>Nutrition data sources.</strong> Food lookup and nutrition matching may rely on third-party
+          data sources such as USDA FoodData Central and Open Food Facts.
+        </li>
+        <li>
+          <strong>Legal or business reasons.</strong> We may disclose information if required by law, to
+          protect rights or safety, or as part of a merger, acquisition, financing, or asset transfer.
+        </li>
+      </ul>
+      <p>
+        We do not sell personal information, and we do not use personal information from NutraMind for
+        third-party advertising.
+      </p>
+
+      <h2>4. Data Retention</h2>
+      <p>
+        We retain information for as long as reasonably necessary to provide NutraMind, maintain the
+        service, comply with legal obligations, resolve disputes, and enforce agreements.
+      </p>
+      <ul>
+        <li>
+          Account, profile, meal, measurement, recipe, repeat-item, and progress-photo data may be kept
+          until you delete it, request deletion, or it is no longer needed for service operations.
+        </li>
+        <li>
+          Chat messages may be retained until cleared within the app, deleted as part of account/data
+          deletion, or no longer needed for service operations.
+        </li>
+        <li>
+          Chat photo attachments are currently designed to expire automatically after approximately 7 days,
+          and may also be removed sooner if chat history is cleared.
+        </li>
+        <li>
+          Voice recordings sent for transcription are processed transiently. We do not intentionally store
+          uploaded audio recordings after transcription is completed, except as needed for short-lived
+          processing, security, or legal reasons.
+        </li>
+      </ul>
+
+      <h2>5. Account Deletion, Data Deletion, and Your Rights</h2>
+      <p>You may have the right to request access to, correction of, export of, or deletion of your data.</p>
+      <p>
+        At this stage, privacy, account deletion, and data deletion requests can be made by contacting us at
+        <a href="mailto:raul.nicola.playground@gmail.com">raul.nicola.playground@gmail.com</a>.
+      </p>
+      <p>
+        If you contact us, please include enough information for us to identify your account and process
+        your request.
+      </p>
+      <ul>
+        <li>
+          If you request account deletion, we will aim to delete or de-identify the account data associated
+          with NutraMind, except where retention is reasonably necessary for security, fraud prevention,
+          legal compliance, dispute resolution, or enforcement purposes.
+        </li>
+        <li>
+          If you only want specific content removed, such as progress photos or chat history, we may process
+          that as a narrower deletion request instead of deleting the full account.
+        </li>
+        <li>
+          Some information may remain in backups or logs for a limited period before it is deleted in the
+          ordinary course of operations.
+        </li>
+      </ul>
+
+      <h2>6. Security</h2>
+      <p>
+        We use reasonable administrative, technical, and organizational measures designed to protect your
+        information. This includes measures designed to protect personal and sensitive data in transit and
+        at rest where appropriate to the service. No method of transmission over the internet or method of
+        storage is completely secure,
+        so we cannot guarantee absolute security.
+      </p>
+
+      <h2>7. International Processing</h2>
+      <p>
+        Your information may be processed and stored in countries other than your own, depending on where
+        our infrastructure and service providers operate.
+      </p>
+
+      <h2>8. Children's Privacy</h2>
+      <p>
+        NutraMind is not directed to children under 13, and we do not knowingly collect personal
+        information from children under 13.
+      </p>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. If we make material changes, we may update
+        the date at the top of this page and take other appropriate steps as required by law.
+      </p>
+
+      <h2>10. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy or want to make a privacy request, contact:
+      </p>
+      <p>
+        Raul Nicola<br />
+        <a href="mailto:raul.nicola.playground@gmail.com">raul.nicola.playground@gmail.com</a>
+      </p>
+    </main>
+  </body>
 </html>
